@@ -1,0 +1,13 @@
+Name,Phone,Email,Address
+Alice Smith,8765432109,alice.smith@gmail.com,MG Road Kochi
+Aron,8123453729,aron@gmail.com,kottayam
+Bob Johnson,7654321098,bob.johnson@gmail.com,Main Street Trivandrum
+Carol White,9543216780,carol.white@gmail.com,Station Road Thrissur
+David Brown,8432109876,david.brown@gmail.com,College Road Ernakulam
+Eve Davis,7321098765,eve.davis@gmail.com,Market Road Alappuzha
+Frank Miller,6210987654,frank.miller@gmail.com,Temple Road Kollam
+Grace Wilson,7109876543,grace.wilson@gmail.com,Beach Road Kozhikode
+Hannah Clark,8098765432,hannah.clark@gmail.com,Civil Station Road Kannur
+John Doe,9876543210,john.doe@gmail.com,Kumarakom Road Kottayam
+Rejeena M,9947891222,rejeenam@gmail.com,Idukki
+justin k,8129768503,justink@gmail.com,kuravilagad
