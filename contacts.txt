@@ -10,4 +10,4 @@ Grace Wilson,7109876543,grace.wilson@gmail.com,Beach Road Kozhikode
 Hannah Clark,8098765432,hannah.clark@gmail.com,Civil Station Road Kannur
 John Doe,9876543210,john.doe@gmail.com,Kumarakom Road Kottayam
 Rejeena M,9947891222,rejeenam@gmail.com,Idukki
-justin k,8129768503,justink@gmail.com,kuravilagad
+justin k,9876543217,justink@gmail.com,kuravilagad
