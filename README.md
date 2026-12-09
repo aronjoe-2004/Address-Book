@@ -28,7 +28,3 @@ The application allows users to add, search, edit, delete, and display contact i
 - Learned to implement contact management operations such as adding, searching, editing, and deleting records using file handling.
 - Faced challenges in maintaining data consistency, handling user input validation, and managing file storage efficiently.
 - Improved programming, debugging, and problem-solving skills while developing a menu-driven application in C.
-
-**Aron Joe**
-
-GitHub: [@aronjoe-](https://github.com/aronjoe-)
